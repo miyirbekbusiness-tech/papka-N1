@@ -7,7 +7,7 @@ ensureFonts();
 const line = (size: number, color: string): React.CSSProperties => ({
   fontFamily: MONT, fontWeight: 900, fontSize: size, lineHeight: 0.9, color, textAlign: 'center', textTransform: 'uppercase',
   WebkitTextStroke: '28px #F2EFE6', paintOrder: 'stroke fill', letterSpacing: -4, whiteSpace: 'nowrap',
-  filter: 'url(#worn)',
+  filter: 'drop-shadow(0 8px 10px rgba(0,0,0,0.8))',
 });
 
 export const Thumb: React.FC = () => (
@@ -27,8 +27,8 @@ export const Thumb: React.FC = () => (
     <Img src={staticFile('user_bg.png')} style={{position: 'absolute', inset: 0, width: 1920, height: 1080, filter: 'contrast(1.1) brightness(1.55) saturate(1.05)'}} />
     <AbsoluteFill style={{background: 'radial-gradient(ellipse at center, rgba(0,0,0,0) 0%, rgba(0,0,0,0.12) 100%)'}} />
     <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', flexDirection: 'column', gap: 0}}>
-      <div style={line(250, '#161616')}>Agar SSSR</div>
-      <div style={line(330, '#D9A62E')}>qaytsa?</div>
+      <div style={line(250, '#000000')}>Agar SSSR</div>
+      <div style={line(330, '#FFD60A')}>qaytsa?</div>
     </AbsoluteFill>
     <AbsoluteFill style={{background: 'radial-gradient(ellipse at center, rgba(0,0,0,0) 65%, rgba(0,0,0,0.35) 100%)'}} />
   </AbsoluteFill>
