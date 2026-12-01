@@ -24,12 +24,12 @@ export const Thumb: React.FC = () => (
         </filter>
       </defs>
     </svg>
-    <Img src={staticFile('soldier_bg.png')} style={{position: 'absolute', inset: 0, width: 1920, height: 1080, filter: 'contrast(1.1) brightness(1.15) saturate(0.85)'}} />
-    <AbsoluteFill style={{background: 'radial-gradient(ellipse at center, rgba(0,0,0,0) 0%, rgba(0,0,0,0.3) 100%)'}} />
+    <Img src={staticFile('user_bg.png')} style={{position: 'absolute', inset: 0, width: 1920, height: 1080, filter: 'contrast(1.1) brightness(1.55) saturate(1.05)'}} />
+    <AbsoluteFill style={{background: 'radial-gradient(ellipse at center, rgba(0,0,0,0) 0%, rgba(0,0,0,0.12) 100%)'}} />
     <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', flexDirection: 'column', gap: 0}}>
       <div style={line(250, '#161616')}>Agar SSSR</div>
       <div style={line(330, '#D9A62E')}>qaytsa?</div>
     </AbsoluteFill>
-    <AbsoluteFill style={{background: 'radial-gradient(ellipse at center, rgba(0,0,0,0) 60%, rgba(0,0,0,0.5) 100%)'}} />
+    <AbsoluteFill style={{background: 'radial-gradient(ellipse at center, rgba(0,0,0,0) 65%, rgba(0,0,0,0.35) 100%)'}} />
   </AbsoluteFill>
 );
