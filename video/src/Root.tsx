@@ -4,6 +4,7 @@ import {TestComp} from './TestComp';
 import {SceneView, T} from './Scene';
 import {ensureFonts} from './fonts';
 import {Hook, HOOK_FRAMES} from './Hook';
+import {Thumb} from './Thumb';
 
 ensureFonts();
 const IDS = Object.keys(T).map(Number).sort((a, b) => a - b);
@@ -23,6 +24,7 @@ export const Root: React.FC = () => (
     <Composition id="Main" component={Main} durationInFrames={total} fps={30} width={1920} height={1080} />
     <Composition id="Scene" component={SceneView as any} durationInFrames={600} fps={30} width={1920} height={1080} defaultProps={{id: 2}}
       calculateMetadata={({props}: any) => ({durationInFrames: T[String(props.id)].frames})} />
+    <Composition id="Thumb" component={Thumb} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="Test" component={TestComp} durationInFrames={60} fps={30} width={1920} height={1080} />
   </>
 );
